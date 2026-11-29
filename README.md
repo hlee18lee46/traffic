@@ -6,7 +6,7 @@ An Arduino Mega 2560 model railway crossing controller written in C++ using Free
 
 ## Demo Video
 
-![Wiring](images/traffictrain.png)
+![Wiring](images/traffictrain.jpg)
 
 https://youtu.be/tVtJ_3ds2PA
 
